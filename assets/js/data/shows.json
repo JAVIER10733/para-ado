@@ -1,0 +1,5 @@
+[
+  { "id": "show-1", "day": "22", "month": "Mar", "name": "Festival Urbano CDMX", "place": "Foro Indie · CDMX", "ticketUrl": "#" },
+  { "id": "show-2", "day": "05", "month": "Abr", "name": "Noche de Trap", "place": "El Plaza Condesa · CDMX", "ticketUrl": "#" },
+  { "id": "show-3", "day": "18", "month": "Abr", "name": "Colo con B-Rex", "place": "Auditorio Blackberry · GDL", "ticketUrl": "#" }
+]

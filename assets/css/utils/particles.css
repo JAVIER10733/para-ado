@@ -1,0 +1,31 @@
+/* ============================================================
+   CANVAS DE PARTÍCULAS (constellation background)
+   ============================================================ */
+.particles-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0; /* detrás de todo el contenido */
+  pointer-events: none; /* no bloquea clicks */
+  opacity: 0.85;
+  transition: opacity 0.6s ease;
+}
+
+/* El contenido del sitio debe ir ENCIMA del canvas */
+.profile-container {
+  position: relative;
+  z-index: 1;
+}
+
+/* En modo claro se atenúa para no competir con el fondo */
+[data-theme="light"] .particles-canvas {
+  opacity: 0.45;
+}
+
+/* Respetar usuarios con animaciones reducidas */
+@media (prefers-reduced-motion: reduce) {
+  .particles-canvas {
+    display: none;
+  }
+}

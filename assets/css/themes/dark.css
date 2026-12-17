@@ -1,0 +1,80 @@
+/* ===== Tema Oscuro Premium (Fondo Aurora) ===== */
+[data-theme="dark"] {
+  --bg-base: #050507; /* Casi negro puro */
+
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* El truco del Glassmorphism: Bordes y fondos semitransparentes */
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-bg-hover: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-border-hover: rgba(255, 255, 255, 0.15);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+
+  /* Reflejo de luz superior (simula el borde del cristal) */
+  --glass-highlight: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+
+  /* ===== FONDO AURORA (Los 4 colores flotando) ===== */
+  background-image:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(var(--color-lila-rgb), 0.15) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 85% 10%,
+      rgba(var(--color-azul-rgb), 0.15) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 20% 80%,
+      rgba(var(--color-palo-rosa-rgb), 0.12) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 80% 90%,
+      rgba(var(--color-verde-rgb), 0.12) 0%,
+      transparent 40%
+    );
+  background-attachment: fixed;
+  background-size: 100% 100%;
+}
+
+/* ===== Tema Claro (Glass sobre blanco) ===== */
+[data-theme="light"] {
+  --bg-base: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+
+  --glass-bg: rgba(255, 255, 255, 0.6);
+  --glass-bg-hover: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(0, 0, 0, 0.06);
+  --glass-border-hover: rgba(0, 0, 0, 0.12);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.8);
+}
+
+[data-theme="light"] body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  background-image:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(var(--color-lila-rgb), 0.1) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 85% 80%,
+      rgba(var(--color-verde-rgb), 0.1) 0%,
+      transparent 40%
+    );
+  background-attachment: fixed;
+}
