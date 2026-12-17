@@ -1,0 +1,71 @@
+.profile-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.avatar-ring {
+  position: relative;
+  padding: 3px;
+  border-radius: var(--radius-full);
+  background: conic-gradient(
+    from 0deg,
+    var(--color-lila),
+    var(--color-palo-rosa),
+    var(--color-azul),
+    var(--color-verde),
+    var(--color-lila)
+  );
+  box-shadow: 0 0 30px rgba(var(--color-lila-rgb), 0.4);
+  animation: spin 6s linear infinite;
+}
+
+.avatar-ring::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: var(--radius-full);
+  background: inherit;
+  filter: blur(16px);
+  opacity: 0.6;
+  z-index: -1;
+}
+
+/* Avatar: tamaño fluido */
+.profile-avatar {
+  width: clamp(100px, 20vw, 120px); /* Entre 100px y 120px según pantalla */
+  height: clamp(100px, 20vw, 120px);
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  border: 3px solid var(--bg-base);
+  display: block;
+}
+
+.profile-name {
+  font-size: var(--fs-xl);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.verified {
+  color: var(--color-azul);
+  font-size: 0.8em;
+}
+
+.profile-bio {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  max-width: 45ch;
+  line-height: 1.6;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

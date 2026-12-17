@@ -1,0 +1,7 @@
+[
+  { "id": "fans", "label": "Fans 👊", "img": "assets/images/highlights/fans.jpg" },
+  { "id": "entrev", "label": "Entrevistas", "img": "assets/images/highlights/entrevistas.jpg" },
+  { "id": "musica", "label": "Mi música", "img": "assets/images/highlights/musica.jpg" },
+  { "id": "contacto", "label": "Contacto", "img": "assets/images/highlights/contacto.jpg" },
+  { "id": "grab", "label": "Para grabación", "img": "assets/images/highlights/grabacion.jpg" }
+]

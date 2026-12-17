@@ -1,0 +1,37 @@
+/* ===== Tema Claro (Clean & Airy) ===== */
+[data-theme="light"] {
+  --bg-primary: #fafafa;
+  --bg-secondary: #ffffff;
+  --bg-elevated: #f4f4f5;
+  --bg-glass: rgba(255, 255, 255, 0.8);
+
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #a1a1aa;
+
+  --accent: #e0281d;
+  --accent-hover: #c02015;
+  --accent-2: #ea7600;
+
+  --border: rgba(0, 0, 0, 0.06);
+  --border-hover: rgba(0, 0, 0, 0.12);
+
+  --mesh-gradient:
+    radial-gradient(
+      circle at 15% 10%,
+      rgba(224, 40, 29, 0.08) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 85% 30%,
+      rgba(234, 118, 0, 0.06) 0%,
+      transparent 40%
+    );
+}
+
+[data-theme="light"] body {
+  background-color: var(--bg-primary);
+  background-image: var(--mesh-gradient);
+  background-attachment: fixed;
+  color: var(--text-primary);
+}

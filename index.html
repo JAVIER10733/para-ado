@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark" data-font="urban">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== SEO Básico ===== -->
+  <title>Adonay99 | Artista Urbano MX 🇲🇽 | Link in Bio</title>
+  <meta name="description" content="Adonay99 - Músico urbano de CDMX. Escucha su música en Spotify, Apple Music y YouTube. Agenda eventos y booking." />
+  <meta name="keywords" content="Adonay99, adonay99, música urbana, rap mexicano, trap, CDMX, Spotify, YouTube, booking" />
+  <meta name="author" content="Adonay99" />
+  <meta name="theme-color" content="#C084FC" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- ===== Open Graph ===== -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Adonay99 | Link in Bio" />
+  <meta property="og:description" content="Artista urbano MX 🇲🇽 · Escucha, mira y agenda eventos." />
+  <meta property="og:image" content="assets/images/avatar.jpg" />
+  <meta property="og:url" content="https://adonay99.com" />
+  <meta property="og:locale" content="es_MX" />
+
+  <!-- ===== Twitter Card ===== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Adonay99 | Link in Bio" />
+  <meta name="twitter:description" content="Artista urbano MX 🇲🇽" />
+  <meta name="twitter:image" content="assets/images/avatar.jpg" />
+
+  <!-- ===== Favicon ===== -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/images/avatar.jpg" />
+
+  <!-- ===== Performance & Preconnect ===== -->
+  <link rel="preconnect" href="https://open.spotify.com" />
+  <link rel="preconnect" href="https://i.scdn.co" />
+  <link rel="preconnect" href="https://www.youtube.com" />
+  <link rel="dns-prefetch" href="https://open.spotify.com" />
+
+  <!-- ===== Google Fonts (Display + Body + Mono) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@400;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Syne:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- ===== CSS Principal ===== -->
+  <link rel="stylesheet" href="assets/css/main.css" />
+
+  <!-- ===== Schema.org (JSON-LD para Google) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "name": "Adonay99",
+    "genre": ["Urban", "Trap", "Rap", "Hip Hop"],
+    "sameAs": [
+      "https://instagram.com/ado_nay99",
+      "https://youtube.com/@Adonay99",
+      "https://open.spotify.com/artist/adonay99"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============================================= -->
+  <!--  🌌 FONDO DE PARTÍCULAS (constellation)        -->
+  <!-- ============================================= -->
+  <canvas id="particles-canvas" class="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Skip link para accesibilidad (teclado) -->
+  <a href="#main" class="u-skip-link">Saltar al contenido</a>
+
+  <!-- Botón flotante para cambiar tema -->
+  <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema claro/oscuro">
+    <span class="theme-toggle__icon" aria-hidden="true">🌙</span>
+  </button>
+
+  <main id="main" class="profile-container">
+
+    <!-- ============================================= -->
+    <!--  1. HERO DEL ARTISTA                           -->
+    <!-- ============================================= -->
+    <header class="profile-header">
+      <div class="avatar-ring">
+        <img
+          src="assets/images/avatar.jpg"
+          alt="Adonay99, artista urbano de CDMX"
+          class="profile-avatar img-fade"
+          width="110" height="110"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+
+      <h1 class="profile-name">
+        Adonay99
+        <span class="verified" title="Cuenta verificada" aria-label="Verificado">✔</span>
+      </h1>
+
+      <p class="profile-bio">
+        Músico(a) · 📍 CDMX · 27 años<br />
+        Artista urbano MX 🇲🇽
+      </p>
+    </header>
+
+    <!-- ============================================= -->
+    <!--  2. 🎧 REPRODUCTOR SPOTIFY (Embed estático)    -->
+    <!-- ============================================= -->
+    <section class="player-section" aria-labelledby="player-title">
+      <h2 class="section-title" id="player-title">🎧 Mi música</h2>
+      <iframe
+        class="spotify-embed"
+        src="https://open.spotify.com/embed/playlist/6qskKllkVPzW0ypGev8PCN?utm_source=generator&theme=0"
+        width="100%"
+        height="152"
+        loading="lazy"
+        title="Playlist oficial de Adonay99 en Spotify"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+    </section>
+
+    <!-- ============================================= -->
+    <!--  3. 🎵 ESCUCHAR EN PLATAFORMAS (links.js)      -->
+    <!-- ============================================= -->
+    <section class="links-section" aria-labelledby="listen-title">
+      <h2 class="section-title" id="listen-title">🎵 Escuchar en</h2>
+      <div class="links-grid" id="links-listen"></div>
+    </section>
+
+    <!-- ============================================= -->
+    <!--  4. 🎬 VER EN YOUTUBE (links.js)               -->
+    <!-- ============================================= -->
+    <section class="links-section" aria-labelledby="youtube-title">
+      <h2 class="section-title" id="youtube-title">🎬 Ver en YouTube</h2>
+      <div class="links-grid" id="links-youtube"></div>
+    </section>
+
+    <!-- ============================================= -->
+    <!--  5. 📸 SEGUIR EN INSTAGRAM (links.js)          -->
+    <!-- ============================================= -->
+    <section class="links-section" aria-labelledby="instagram-title">
+      <h2 class="section-title" id="instagram-title">📸 Seguir en Instagram</h2>
+      <div class="links-grid" id="links-instagram"></div>
+    </section>
+
+    <!-- ============================================= -->
+    <!--  6. 🌐 OTRAS REDES (links.js)                  -->
+    <!-- ============================================= -->
+    <section class="links-section" aria-labelledby="social-title">
+      <h2 class="section-title" id="social-title">🌐 Otras redes</h2>
+      <div class="social-grid" id="links-social"></div>
+    </section>
+
+
+
+    <!-- ============================================= -->
+    <!--  8. 📩 BOOKING / CONTACTO                      -->
+    <!-- ============================================= -->
+    <section class="contact-box" aria-labelledby="contact-title">
+      <h2 class="u-sr-only" id="contact-title">Contacto y Booking</h2>
+      <p class="contact-box__label">📩 Para eventos, booking y colaboraciones:</p>
+      <a href="https://wa.me/529841053867?text=Hola%20Adonay99%2C%20me%20interesa%20agendar%20un%20evento%20🎤" class="contact-box__phone" target="_blank" rel="noopener">
+        📱 WhatsApp: 52 984 105 3867
+      </a>
+      <a href="mailto:booking@adonay99.com" class="contact-box__email">
+        ✉️ booking@adonay99.com
+      </a>
+    </section>
+
+    <!-- ============================================= -->
+    <!--  9. FOOTER                                     -->
+    <!-- ============================================= -->
+    <footer class="site-footer">
+      <p class="site-footer__copy">© <span id="year"></span> Adonay99 · Todos los derechos reservados</p>
+      <p class="site-footer__made">Hecho con ❤️ en México 🇲🇽</p>
+    </footer>
+
+  </main>
+
+  <!-- ============================================= -->
+  <!--  10. BOTÓN FLOTANTE EDITAR (FAB)               -->
+  <!-- ============================================= -->
+  <button id="editor-open" class="editor-fab" aria-label="Abrir editor">
+    <span class="editor-fab__icon">✏️</span>
+  </button>
+
+  <!-- ============================================= -->
+  <!--  11. MODAL DE CONTRASEÑA                       -->
+  <!-- ============================================= -->
+  <div id="password-modal" class="password-modal" aria-hidden="true">
+    <div class="password-modal__backdrop"></div>
+    <div class="password-modal__content">
+      <button class="password-modal__close" aria-label="Cerrar">✕</button>
+      <div class="password-modal__icon">🔐</div>
+      <h3 class="password-modal__title">Acceso de administrador</h3>
+      <p class="password-modal__subtitle">Ingresa la contraseña para editar el perfil</p>
+      <form id="password-form" class="password-modal__form">
+        <div class="password-modal__input-wrap">
+          <input
+            type="password"
+            id="password-input"
+            class="password-modal__input"
+            placeholder="Contraseña"
+            autocomplete="off"
+            required
+          />
+          <button type="button" id="toggle-password" class="password-modal__eye" aria-label="Mostrar/ocultar">👁️</button>
+        </div>
+        <p class="password-modal__error" id="password-error">❌ Contraseña incorrecta</p>
+        <button type="submit" class="password-modal__submit">🔓 Desbloquear</button>
+        <label class="password-modal__remember">
+          <input type="checkbox" id="remember-session" />
+          <span>Recordar sesión en esta pestaña</span>
+        </label>
+      </form>
+      <p class="password-modal__hint">💡 Pista: el nombre del artista</p>
+    </div>
+  </div>
+
+  <!-- ============================================= -->
+  <!--  12. DRAWER DEL EDITOR                         -->
+  <!-- ============================================= -->
+  <div id="editor-backdrop" class="editor-backdrop" aria-hidden="true"></div>
+
+  <aside id="editor-drawer" class="editor-drawer" aria-hidden="true" role="dialog" aria-label="Editor de perfil">
+    <header class="editor-drawer__header">
+      <div>
+        <h2 class="editor-drawer__title">🎛️ Editor en vivo</h2>
+        <p class="editor-drawer__subtitle" id="history-label">Sin cambios</p>
+      </div>
+      <div class="editor-toolbar">
+        <button id="btn-undo" class="tool-btn" title="Deshacer (Ctrl+Z)" disabled>↩</button>
+        <button id="btn-redo" class="tool-btn" title="Rehacer (Ctrl+Y)" disabled>↪</button>
+        <span class="tool-divider"></span>
+        <button id="btn-export" class="tool-btn" title="Exportar JSON">📥</button>
+        <label class="tool-btn" title="Importar JSON">
+          📤
+          <input type="file" id="btn-import" accept=".json" hidden />
+        </label>
+        <span class="tool-divider"></span>
+        <a href="pages/stats.html?admin" class="tool-btn" title="Ver analytics">📊</a>
+        <button id="btn-drawer-theme" class="tool-btn" title="Tema del editor">🌓</button>
+        <button id="editor-close" class="editor-drawer__close" aria-label="Cerrar">✕</button>
+      </div>
+    </header>
+
+    <div class="editor-drawer__body">
+
+      <!-- Perfil -->
+      <section class="editor-section" data-stagger="1">
+        <h3 class="editor-section__title">👤 Perfil</h3>
+        <label class="editor-field">
+          <span>Nombre artístico</span>
+          <input type="text" id="edit-name" class="editor-input" placeholder="Adonay99" />
+        </label>
+        <label class="editor-field">
+          <span>Bio</span>
+          <textarea id="edit-bio" class="editor-input editor-input--textarea" rows="2" placeholder="Artista urbano MX"></textarea>
+        </label>
+      </section>
+
+      <!-- Color de acento -->
+      <section class="editor-section" data-stagger="2">
+        <h3 class="editor-section__title">🎨 Color de marca</h3>
+        <div class="accent-swatches" id="accent-swatches">
+          <button class="accent-swatch" data-color="#C084FC" style="--sw:#C084FC" aria-label="Lila"></button>
+          <button class="accent-swatch" data-color="#F472B6" style="--sw:#F472B6" aria-label="Palo rosa"></button>
+          <button class="accent-swatch" data-color="#60A5FA" style="--sw:#60A5FA" aria-label="Azul"></button>
+          <button class="accent-swatch" data-color="#34D399" style="--sw:#34D399" aria-label="Verde"></button>
+          <button class="accent-swatch" data-color="#FBBF24" style="--sw:#FBBF24" aria-label="Ámbar"></button>
+          <button class="accent-swatch" data-color="#F87171" style="--sw:#F87171" aria-label="Rojo"></button>
+        </div>
+      </section>
+
+      <!-- Playlist de Spotify -->
+      <section class="editor-section" data-stagger="3">
+        <h3 class="editor-section__title">🎧 Playlist de Spotify</h3>
+        <label class="editor-field">
+          <span>URL del embed</span>
+          <input type="url" id="edit-playlist" class="editor-input" placeholder="https://open.spotify.com/embed/playlist/..." />
+        </label>
+      </section>
+
+      <!-- Preset tipográfico -->
+      <section class="editor-section" data-stagger="4">
+        <h3 class="editor-section__title">🔤 Tipografía</h3>
+        <div class="font-presets" id="font-presets">
+          <button class="font-preset" data-font="urban">
+            <span class="font-preset__name" style="font-family:'Unbounded'">Urban</span>
+            <span class="font-preset__preview" style="font-family:'Inter'">Adonay99</span>
+          </button>
+          <button class="font-preset" data-font="tech">
+            <span class="font-preset__name" style="font-family:'Space Grotesk'">Tech</span>
+            <span class="font-preset__preview" style="font-family:'Manrope'">Adonay99</span>
+          </button>
+          <button class="font-preset" data-font="clean">
+            <span class="font-preset__name" style="font-family:'Outfit'">Clean</span>
+            <span class="font-preset__preview" style="font-family:'Plus Jakarta Sans'">Adonay99</span>
+          </button>
+          <button class="font-preset" data-font="editorial">
+            <span class="font-preset__name" style="font-family:'Syne'">Editorial</span>
+            <span class="font-preset__preview" style="font-family:'Inter'">Adonay99</span>
+          </button>
+          <button class="font-preset" data-font="dev">
+            <span class="font-preset__name" style="font-family:'JetBrains Mono'">Dev</span>
+            <span class="font-preset__preview" style="font-family:'Inter'">Adonay99</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Escuchar en -->
+      <section class="editor-section" data-stagger="5">
+        <div class="editor-section__header">
+          <h3 class="editor-section__title">🎵 Escuchar en</h3>
+          <button id="add-listen-link" class="editor-btn editor-btn--ghost">+ Agregar</button>
+        </div>
+        <ul id="editor-listen-list" class="editor-links-list"></ul>
+      </section>
+
+      <!-- YouTube -->
+      <section class="editor-section" data-stagger="6">
+        <div class="editor-section__header">
+          <h3 class="editor-section__title">🎬 Ver en YouTube</h3>
+          <button id="add-youtube-link" class="editor-btn editor-btn--ghost">+ Agregar</button>
+        </div>
+        <ul id="editor-youtube-list" class="editor-links-list"></ul>
+      </section>
+
+      <!-- Instagram -->
+      <section class="editor-section" data-stagger="7">
+        <div class="editor-section__header">
+          <h3 class="editor-section__title">📸 Seguir en Instagram</h3>
+          <button id="add-instagram-link" class="editor-btn editor-btn--ghost">+ Agregar</button>
+        </div>
+        <ul id="editor-instagram-list" class="editor-links-list"></ul>
+      </section>
+
+      <!-- Otras redes -->
+      <section class="editor-section" data-stagger="8">
+        <div class="editor-section__header">
+          <h3 class="editor-section__title">🌐 Otras redes</h3>
+          <button id="add-social-link" class="editor-btn editor-btn--ghost">+ Agregar</button>
+        </div>
+        <ul id="editor-social-list" class="editor-links-list"></ul>
+      </section>
+
+      <!-- ============================================= -->
+      <!--  📝 FORMULARIO INLINE (al final del body)      -->
+      <!--  ✅ FUERA de las sections para que NO lo corte -->
+      <!--     el overflow del drawer                     -->
+      <!-- ============================================= -->
+      <div id="link-form" class="link-form">
+        <h4 class="link-form__title">✏️ Editar link</h4>
+        <label class="editor-field">
+          <span>Título</span>
+          <input type="text" id="link-form-title" class="editor-input" placeholder="🎵 Mi Spotify" />
+        </label>
+        <label class="editor-field">
+          <span>URL</span>
+          <input type="url" id="link-form-url" class="editor-input" placeholder="https://..." />
+        </label>
+        <label class="editor-field">
+          <span>Ícono</span>
+          <select id="link-form-icon" class="editor-input">
+            <option value="spotify">Spotify</option>
+            <option value="youtube">YouTube</option>
+            <option value="instagram">Instagram</option>
+            <option value="tiktok">TikTok</option>
+            <option value="whatsapp">WhatsApp</option>
+            <option value="facebook">Facebook</option>
+            <option value="x">X (Twitter)</option>
+            <option value="threads">Threads</option>
+            <option value="apple-music">Apple Music</option>
+            <option value="deezer">Deezer</option>
+            <option value="soundcloud">SoundCloud</option>
+            <option value="globe">Globo (genérico)</option>
+          </select>
+        </label>
+        <div class="link-form__actions">
+          <button type="button" id="link-form-cancel" class="editor-btn editor-btn--ghost">Cancelar</button>
+          <button type="button" id="link-form-save" class="editor-btn editor-btn--primary">➕ Agregar</button>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="editor-drawer__footer">
+      <button id="editor-reset" class="editor-btn editor-btn--danger">↺ Reset</button>
+      <button id="editor-save" class="editor-btn editor-btn--primary">
+        <span class="editor-btn__label">💾 Guardar</span>
+        <span class="editor-btn__progress"></span>
+      </button>
+    </footer>
+  </aside>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" aria-live="polite">
+    <span class="toast__icon">✓</span>
+    <span class="toast__msg">Cambios guardados</span>
+  </div>
+
+  <!-- Canvas de confetti -->
+  <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+
+  <!-- Fallback si el usuario tiene JS desactivado -->
+  <noscript>
+    <p class="noscript-msg">
+      Activa JavaScript para ver los enlaces y los próximos shows. 🎵
+    </p>
+  </noscript>
+
+  <!-- ===== JavaScript Principal (Módulo) ===== -->
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
